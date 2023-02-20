@@ -7,7 +7,7 @@
 <img width="270" alt="Unapplied import settings" src="https://user-images.githubusercontent.com/109474525/220183045-412b46c6-53a2-4adf-ac20-ea232152fb89.png">
 
 
-# 2. Add Prefab
+# 2. Add item script
 1. Go to `Assets/Scripts/Objects/Item scripts/ItemDatabase` to create a new item script.
 2. Right click to open the menu, go to `Create > Scriptable Object > Create New Item` to create a new item.
 <img width="270" alt="Shader Vwrisnt Colscton" src="https://user-images.githubusercontent.com/109474525/220183155-830dcb71-e9fd-4c78-85ee-4436ad4fb201.png">
