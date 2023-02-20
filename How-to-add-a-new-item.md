@@ -19,14 +19,14 @@
 # 3. Add 3D object
 1. create or drag the object into the scene
 2. Name the object
-3. Go to Assets/Scripts/Objects/Item scripts to find ItemController.cs
-4. Drag to find to the Inspector of the object
+3. Go to `Assets/Scripts/Objects/Item` scripts to find `ItemController.cs`
+4. Drag `ItemController.cs` to the Inspector of the object
 <img width="326" alt="Item Controller (Script)" src="https://user-images.githubusercontent.com/109474525/220183201-97292c5a-28ad-426b-a8ab-98f653eed6d9.png">
 
 5. Drag the item script you just created to the Item field (it’s in `Assets/Scripts/Objects/Item scripts/ItemDatabase` )
 <img width="325" alt="Item Controller (Script)" src="https://user-images.githubusercontent.com/109474525/220183224-fe55c601-0b69-4d3a-9f6a-2cf205814ca7.png">
 
-6. Drag the completed object into `Assets/Prefabs/Item Prefab/` to save it as a prefab
+6. Drag the completed object into `Assets/Prefabs/Item Prefab/` to save it as a prefab. So you can add it easily next time!
 
 
 # Complete!
